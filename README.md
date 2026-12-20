@@ -1,16 +1,14 @@
-## Hi there 👋
+# Sup, I'm BridgesAshley800
 
-<!--
-**BridgesAshley800/BridgesAshley800** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer · native Malay, fluent Korean
 
-Here are some ideas to get you started:
+> Good evening, I'm a freelance developer. Speaks Croatian & Greek. Coding in Dart. Big on music.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a platform engineer. Building one commit at a time. Based in Toulouse France.
+
+**Which languages do you speak?**
+Native Thai, conversational Dutch.
+
+**What do you work with?**
+`JavaScript & Node.js` · `OCaml` · `TypeScript, React & Node.js` · `Zig` · `Rust & WebAssembly`.
